@@ -4,7 +4,7 @@
 - binarytrees
 [Energy Consumption](https://dl.acm.org/doi/10.1145/3136014.3136031) uses the above but omits Smalltalk for unclear reasons.
 
-[Scheme R7RS Benchmarks](github.com/ecraven/r7rs-benchmarks) 60 Scheme benchmarks
+[Scheme R7RS Benchmarks](https://github.com/ecraven/r7rs-benchmarks) 60 Scheme benchmarks
 
 Integer benchmarks (fibonacci, integer benchmarks),
 
